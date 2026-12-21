@@ -92,12 +92,6 @@ proxy-groups:
     type: select
     include-all: true
 
-    
-  - name: 节点选择
-    type: select
-    proxies:
-      - dmit_ss2022
-
   - name: 哔哩哔哩
     type: select
     proxies: [DIRECT, 节点选择]
